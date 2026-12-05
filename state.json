@@ -1,6 +1,8 @@
 {
-  "last_checked_date": "2026-12-03",
-  "last_vix_close": 18.46,
-  "last_crossing_dates": [],
-  "updated_at_utc": "2026-12-04T11:17:17+00:00"
+  "last_checked_date": "2026-12-04",
+  "last_vix_close": 21.67,
+  "last_crossing_dates": [
+    "2026-12-04"
+  ],
+  "updated_at_utc": "2026-12-05T03:50:56+00:00"
 }
